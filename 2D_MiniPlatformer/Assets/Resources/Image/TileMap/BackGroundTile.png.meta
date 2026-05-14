@@ -1,0 +1,2237 @@
+fileFormatVersion: 2
+guid: 0eff790925301e648b20389db51ffc0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8077058273549101122
+    second: BackGroundTile_0
+  - first:
+      213: 7581666131274328063
+    second: BackGroundTile_1
+  - first:
+      213: 817882587287271633
+    second: BackGroundTile_2
+  - first:
+      213: 8008403252333249975
+    second: BackGroundTile_3
+  - first:
+      213: -2194414899101066364
+    second: BackGroundTile_4
+  - first:
+      213: -1820718364260949647
+    second: BackGroundTile_5
+  - first:
+      213: -4485861510621204614
+    second: BackGroundTile_6
+  - first:
+      213: 7403444087280142473
+    second: BackGroundTile_7
+  - first:
+      213: 7088429534955945515
+    second: BackGroundTile_8
+  - first:
+      213: -1037951281270355600
+    second: BackGroundTile_9
+  - first:
+      213: 7870944761405831756
+    second: BackGroundTile_10
+  - first:
+      213: 5315590026415259709
+    second: BackGroundTile_11
+  - first:
+      213: -6375662487213215968
+    second: BackGroundTile_12
+  - first:
+      213: -3758179031564774354
+    second: BackGroundTile_13
+  - first:
+      213: 1342638904564311911
+    second: BackGroundTile_14
+  - first:
+      213: 3089637927958253963
+    second: BackGroundTile_15
+  - first:
+      213: 2070502270047507474
+    second: BackGroundTile_16
+  - first:
+      213: 2445428533897477901
+    second: BackGroundTile_17
+  - first:
+      213: 2372281381807435043
+    second: BackGroundTile_18
+  - first:
+      213: 2796246905896283353
+    second: BackGroundTile_19
+  - first:
+      213: 2540837354702100809
+    second: BackGroundTile_20
+  - first:
+      213: 8663384706413467435
+    second: BackGroundTile_21
+  - first:
+      213: 6677277658662892667
+    second: BackGroundTile_22
+  - first:
+      213: -7089300652761534074
+    second: BackGroundTile_23
+  - first:
+      213: -1334878158626498761
+    second: BackGroundTile_24
+  - first:
+      213: -4557303387056512760
+    second: BackGroundTile_25
+  - first:
+      213: -7598676032808613525
+    second: BackGroundTile_26
+  - first:
+      213: -87141234583555335
+    second: BackGroundTile_27
+  - first:
+      213: 4130975893232917959
+    second: BackGroundTile_28
+  - first:
+      213: 6127870764172127220
+    second: BackGroundTile_29
+  - first:
+      213: 1725614464022835377
+    second: BackGroundTile_30
+  - first:
+      213: -8781814647449673429
+    second: BackGroundTile_31
+  - first:
+      213: -2248478666547702535
+    second: BackGroundTile_32
+  - first:
+      213: 4410343259111653622
+    second: BackGroundTile_33
+  - first:
+      213: -7873524836071837083
+    second: BackGroundTile_34
+  - first:
+      213: 108054084483834475
+    second: BackGroundTile_35
+  - first:
+      213: -7327912295734698065
+    second: BackGroundTile_36
+  - first:
+      213: -2586219309784244574
+    second: BackGroundTile_37
+  - first:
+      213: 4833025265994249631
+    second: BackGroundTile_38
+  - first:
+      213: 6956318362173409046
+    second: BackGroundTile_39
+  - first:
+      213: 3291459211240478710
+    second: BackGroundTile_40
+  - first:
+      213: -7172502067895880175
+    second: BackGroundTile_41
+  - first:
+      213: -899079669236336541
+    second: BackGroundTile_42
+  - first:
+      213: -1856783399231681943
+    second: BackGroundTile_43
+  - first:
+      213: 245670392579716032
+    second: BackGroundTile_44
+  - first:
+      213: -4909556588423065383
+    second: BackGroundTile_45
+  - first:
+      213: 3282038999637934874
+    second: BackGroundTile_46
+  - first:
+      213: -293018186817576070
+    second: BackGroundTile_47
+  - first:
+      213: 440130523640500401
+    second: BackGroundTile_48
+  - first:
+      213: 9183332627731061534
+    second: BackGroundTile_49
+  - first:
+      213: -7589382843041755337
+    second: BackGroundTile_50
+  - first:
+      213: 6704582887122140699
+    second: BackGroundTile_51
+  - first:
+      213: 4610202066818001206
+    second: BackGroundTile_52
+  - first:
+      213: 2693455597094462592
+    second: BackGroundTile_53
+  - first:
+      213: 1917817464103378961
+    second: BackGroundTile_54
+  - first:
+      213: 8783062924386739409
+    second: BackGroundTile_55
+  - first:
+      213: 802344996101103552
+    second: BackGroundTile_56
+  - first:
+      213: 7397472167846417548
+    second: BackGroundTile_57
+  - first:
+      213: 3977847378760094899
+    second: BackGroundTile_58
+  - first:
+      213: -8019646724874709948
+    second: BackGroundTile_59
+  - first:
+      213: 3948121389227981625
+    second: BackGroundTile_60
+  - first:
+      213: 5485279943456835976
+    second: BackGroundTile_61
+  - first:
+      213: 4638721030480362634
+    second: BackGroundTile_62
+  - first:
+      213: -5311577404906582084
+    second: BackGroundTile_63
+  - first:
+      213: -5364682519651820791
+    second: BackGroundTile_64
+  - first:
+      213: -2945521753364366820
+    second: BackGroundTile_65
+  - first:
+      213: -1488204803343010958
+    second: BackGroundTile_66
+  - first:
+      213: -2762423728471944143
+    second: BackGroundTile_67
+  - first:
+      213: 4966089895391735416
+    second: BackGroundTile_68
+  - first:
+      213: -7557067282526739570
+    second: BackGroundTile_69
+  - first:
+      213: 1535245562408855941
+    second: BackGroundTile_70
+  - first:
+      213: 2516015466824020164
+    second: BackGroundTile_71
+  - first:
+      213: -4373203260194152220
+    second: BackGroundTile_72
+  - first:
+      213: -674536507483226706
+    second: BackGroundTile_73
+  - first:
+      213: 584426363709423814
+    second: BackGroundTile_74
+  - first:
+      213: 1746777233825508306
+    second: BackGroundTile_75
+  - first:
+      213: 446202980805277354
+    second: BackGroundTile_76
+  - first:
+      213: 946028221669098602
+    second: BackGroundTile_77
+  - first:
+      213: -939619484241648986
+    second: BackGroundTile_78
+  - first:
+      213: -6770094162019451441
+    second: BackGroundTile_79
+  - first:
+      213: 3906740272168667578
+    second: BackGroundTile_80
+  - first:
+      213: -1674871910276260112
+    second: BackGroundTile_81
+  - first:
+      213: -5923880816291233129
+    second: BackGroundTile_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BackGroundTile_2
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 715
+        width: 103
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d83c3b31e3b95b00800000000000000
+      internalID: 817882587287271633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_3
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 715
+        width: 104
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b50861e350932f60800000000000000
+      internalID: 8008403252333249975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_4
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 716
+        width: 94
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b9149964fdb81e0800000000000000
+      internalID: -2194414899101066364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_5
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 715
+        width: 91
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17122365b428bb6e0800000000000000
+      internalID: -1820718364260949647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_6
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 714
+        width: 93
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f63d329b40fb1c0800000000000000
+      internalID: -4485861510621204614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_7
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 716
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9888cc81c215eb660800000000000000
+      internalID: 7403444087280142473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_8
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 716
+        width: 92
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ebf6e1b192f5260800000000000000
+      internalID: 7088429534955945515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 718
+        width: 91
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07908b91fc47891f0800000000000000
+      internalID: -1037951281270355600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_10
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 719
+        width: 93
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4af056fe863b3d60800000000000000
+      internalID: 7870944761405831756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_11
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 711
+        width: 87
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30471047f4c4c940800000000000000
+      internalID: 5315590026415259709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_12
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 711
+        width: 89
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f6fd16fb81587a0800000000000000
+      internalID: -6375662487213215968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_13
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 709
+        width: 84
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24924d151448dbc0800000000000000
+      internalID: -3758179031564774354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_14
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 609
+        width: 95
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767ec2858f202a210800000000000000
+      internalID: 1342638904564311911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_15
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 605
+        width: 96
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81968c635990ea20800000000000000
+      internalID: 3089637927958253963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_16
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 604
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21452d838d6ebbc10800000000000000
+      internalID: 2070502270047507474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_17
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 602
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f309e8b48efe120800000000000000
+      internalID: 2445428533897477901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_18
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 602
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32da7ed09590ce020800000000000000
+      internalID: 2372281381807435043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_19
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 604
+        width: 86
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcab3aeeb34ec620800000000000000
+      internalID: 2796246905896283353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_20
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 603
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949df07bc1ed24320800000000000000
+      internalID: 2540837354702100809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_21
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 602
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27935a6d768a3870800000000000000
+      internalID: 8663384706413467435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_22
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 603
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74f04f17a47aac50800000000000000
+      internalID: 6677277658662892667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_23
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 600
+        width: 74
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6813436fd9ebd9d90800000000000000
+      internalID: -7089300652761534074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_24
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 599
+        width: 74
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737d3a0236f897de0800000000000000
+      internalID: -1334878158626498761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_25
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 599
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801efc017b431c0c0800000000000000
+      internalID: -4557303387056512760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_26
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 496
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b690b2d58641c8690800000000000000
+      internalID: -7598676032808613525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_27
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 497
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2bb5342896acef0800000000000000
+      internalID: -87141234583555335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 497
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd99d320bc245930800000000000000
+      internalID: 4130975893232917959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_29
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 497
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb2bff3ef19a0550800000000000000
+      internalID: 6127870764172127220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_30
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 497
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b07b5b563d92f710800000000000000
+      internalID: 1725614464022835377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_31
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 497
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21a07f2b1ab02680800000000000000
+      internalID: -8781814647449673429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_32
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 497
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f45163d09ccbc0e0800000000000000
+      internalID: -2248478666547702535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_33
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 503
+        width: 82
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f083e0c3dfa43d30800000000000000
+      internalID: 4410343259111653622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_34
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 505
+        width: 83
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562f8b790ee9bb290800000000000000
+      internalID: -7873524836071837083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_35
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 507
+        width: 79
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62603a0e92ef7100800000000000000
+      internalID: 108054084483834475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_36
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 509
+        width: 76
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf148b87960e4a90800000000000000
+      internalID: -7327912295734698065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_37
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 509
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aedd097d37eb1cd0800000000000000
+      internalID: -2586219309784244574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_38
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 391
+        width: 94
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95331a7fda521340800000000000000
+      internalID: 4833025265994249631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_39
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 391
+        width: 95
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6178fd9b1bec98060800000000000000
+      internalID: 6956318362173409046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_40
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 391
+        width: 90
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f71da6b6bc9dad20800000000000000
+      internalID: 3291459211240478710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_41
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 394
+        width: 75
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116bf4cee57267c90800000000000000
+      internalID: -7172502067895880175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_42
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 396
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368746aedc3d583f0800000000000000
+      internalID: -899079669236336541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_43
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 394
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a04f706516b36e0800000000000000
+      internalID: -1856783399231681943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_44
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 394
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c37b81abebc86300800000000000000
+      internalID: 245670392579716032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_45
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 394
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d05d567b40cddbb0800000000000000
+      internalID: -4909556588423065383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_46
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 381
+        width: 85
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13c568c4152c8d20800000000000000
+      internalID: 3282038999637934874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_47
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 381
+        width: 85
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a736206f28dfeebf0800000000000000
+      internalID: -293018186817576070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_48
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 381
+        width: 83
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0166c1168ab1600800000000000000
+      internalID: 440130523640500401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_49
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 275
+        width: 96
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b1a2a9e50c17f70800000000000000
+      internalID: 9183332627731061534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_50
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 276
+        width: 102
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f4d08b3881da690800000000000000
+      internalID: -7589382843041755337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_51
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 276
+        width: 88
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ef31a0d967b0d50800000000000000
+      internalID: 6704582887122140699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_52
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 284
+        width: 91
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63965779a5abaff30800000000000000
+      internalID: 4610202066818001206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_53
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 291
+        width: 88
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0846a135893116520800000000000000
+      internalID: 2693455597094462592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_54
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 292
+        width: 92
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1102ce392d47d9a10800000000000000
+      internalID: 1917817464103378961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_55
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 279
+        width: 89
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4a9ffe135b3e970800000000000000
+      internalID: 8783062924386739409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_56
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 284
+        width: 81
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf1befd580822b00800000000000000
+      internalID: 802344996101103552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_57
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 299
+        width: 88
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8413504eb919a660800000000000000
+      internalID: 7397472167846417548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_58
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 276
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4d6bd8d17243730800000000000000
+      internalID: 3977847378760094899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_59
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 276
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444d7bb2bcd74b090800000000000000
+      internalID: -8019646724874709948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_60
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 176
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b3e074c7b8ac630800000000000000
+      internalID: 3948121389227981625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_62
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 171
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c7ae1433c006040800000000000000
+      internalID: 4638721030480362634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_63
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 177
+        width: 66
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf4d8ffd7c7946b0800000000000000
+      internalID: -5311577404906582084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_64
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 177
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bd763fba1dc85b0800000000000000
+      internalID: -5364682519651820791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_65
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 177
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1af78442976f17d0800000000000000
+      internalID: -2945521753364366820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_66
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 171
+        width: 45
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273b5bfbd95d85be0800000000000000
+      internalID: -1488204803343010958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_67
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 162
+        width: 79
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134d1514146e9a9d0800000000000000
+      internalID: -2762423728471944143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_68
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 161
+        width: 81
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e2b79c2781be440800000000000000
+      internalID: 4966089895391735416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_69
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 162
+        width: 63
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8364497857ef1790800000000000000
+      internalID: -7557067282526739570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_70
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 175
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589ef5674b94e4510800000000000000
+      internalID: 1535245562408855941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_71
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 176
+        width: 77
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c03f659cbeaae220800000000000000
+      internalID: 2516015466824020164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_72
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 57
+        width: 83
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e02c891ec24f43c0800000000000000
+      internalID: -4373203260194152220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_73
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 57
+        width: 84
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadfd6bce9093a6f0800000000000000
+      internalID: -674536507483226706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_74
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 57
+        width: 81
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0064e6eac4c1800800000000000000
+      internalID: 584426363709423814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_75
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 65
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dba8eba3accd3810800000000000000
+      internalID: 1746777233825508306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_76
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 60
+        width: 73
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa67e983f3b313600800000000000000
+      internalID: 446202980805277354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_77
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 57
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64c414c7a7f02d00800000000000000
+      internalID: 946028221669098602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_78
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 59
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2adb1be0dc5f2f0800000000000000
+      internalID: -939619484241648986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_79
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 57
+        width: 63
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd72e8aa3bcb02a0800000000000000
+      internalID: -6770094162019451441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_80
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 51
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab983582497873630800000000000000
+      internalID: 3906740272168667578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_81
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 56
+        width: 70
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe14b71fd8a1c8e0800000000000000
+      internalID: -1674871910276260112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BackGroundTile_82
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 49
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792c53d98c52acda0800000000000000
+      internalID: -5923880816291233129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      BackGroundTile_0: 8077058273549101122
+      BackGroundTile_1: 7581666131274328063
+      BackGroundTile_10: 7870944761405831756
+      BackGroundTile_11: 5315590026415259709
+      BackGroundTile_12: -6375662487213215968
+      BackGroundTile_13: -3758179031564774354
+      BackGroundTile_14: 1342638904564311911
+      BackGroundTile_15: 3089637927958253963
+      BackGroundTile_16: 2070502270047507474
+      BackGroundTile_17: 2445428533897477901
+      BackGroundTile_18: 2372281381807435043
+      BackGroundTile_19: 2796246905896283353
+      BackGroundTile_2: 817882587287271633
+      BackGroundTile_20: 2540837354702100809
+      BackGroundTile_21: 8663384706413467435
+      BackGroundTile_22: 6677277658662892667
+      BackGroundTile_23: -7089300652761534074
+      BackGroundTile_24: -1334878158626498761
+      BackGroundTile_25: -4557303387056512760
+      BackGroundTile_26: -7598676032808613525
+      BackGroundTile_27: -87141234583555335
+      BackGroundTile_28: 4130975893232917959
+      BackGroundTile_29: 6127870764172127220
+      BackGroundTile_3: 8008403252333249975
+      BackGroundTile_30: 1725614464022835377
+      BackGroundTile_31: -8781814647449673429
+      BackGroundTile_32: -2248478666547702535
+      BackGroundTile_33: 4410343259111653622
+      BackGroundTile_34: -7873524836071837083
+      BackGroundTile_35: 108054084483834475
+      BackGroundTile_36: -7327912295734698065
+      BackGroundTile_37: -2586219309784244574
+      BackGroundTile_38: 4833025265994249631
+      BackGroundTile_39: 6956318362173409046
+      BackGroundTile_4: -2194414899101066364
+      BackGroundTile_40: 3291459211240478710
+      BackGroundTile_41: -7172502067895880175
+      BackGroundTile_42: -899079669236336541
+      BackGroundTile_43: -1856783399231681943
+      BackGroundTile_44: 245670392579716032
+      BackGroundTile_45: -4909556588423065383
+      BackGroundTile_46: 3282038999637934874
+      BackGroundTile_47: -293018186817576070
+      BackGroundTile_48: 440130523640500401
+      BackGroundTile_49: 9183332627731061534
+      BackGroundTile_5: -1820718364260949647
+      BackGroundTile_50: -7589382843041755337
+      BackGroundTile_51: 6704582887122140699
+      BackGroundTile_52: 4610202066818001206
+      BackGroundTile_53: 2693455597094462592
+      BackGroundTile_54: 1917817464103378961
+      BackGroundTile_55: 8783062924386739409
+      BackGroundTile_56: 802344996101103552
+      BackGroundTile_57: 7397472167846417548
+      BackGroundTile_58: 3977847378760094899
+      BackGroundTile_59: -8019646724874709948
+      BackGroundTile_6: -4485861510621204614
+      BackGroundTile_60: 3948121389227981625
+      BackGroundTile_61: 5485279943456835976
+      BackGroundTile_62: 4638721030480362634
+      BackGroundTile_63: -5311577404906582084
+      BackGroundTile_64: -5364682519651820791
+      BackGroundTile_65: -2945521753364366820
+      BackGroundTile_66: -1488204803343010958
+      BackGroundTile_67: -2762423728471944143
+      BackGroundTile_68: 4966089895391735416
+      BackGroundTile_69: -7557067282526739570
+      BackGroundTile_7: 7403444087280142473
+      BackGroundTile_70: 1535245562408855941
+      BackGroundTile_71: 2516015466824020164
+      BackGroundTile_72: -4373203260194152220
+      BackGroundTile_73: -674536507483226706
+      BackGroundTile_74: 584426363709423814
+      BackGroundTile_75: 1746777233825508306
+      BackGroundTile_76: 446202980805277354
+      BackGroundTile_77: 946028221669098602
+      BackGroundTile_78: -939619484241648986
+      BackGroundTile_79: -6770094162019451441
+      BackGroundTile_8: 7088429534955945515
+      BackGroundTile_80: 3906740272168667578
+      BackGroundTile_81: -1674871910276260112
+      BackGroundTile_82: -5923880816291233129
+      BackGroundTile_9: -1037951281270355600
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
